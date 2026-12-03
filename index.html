@@ -1,110 +1,728 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>My Personal Site</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Christopher Stone — Computer Science student and software developer. Explore my projects, technical skills, and experience.">
+
+    <title>Christopher Stone | Software Developer</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script src="script.js" defer></script>
 </head>
+
 <body>
 
-  <!-- HERO SECTION -->
-  <header class="hero">
-      <h1>Hello, I'm Christopher Stone!</h1>
-      <p>Computer Science Student • Aspiring Full Stack Developer</p>
-  </header>
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="nav-container">
 
-  <!-- ABOUT SECTION -->
-  <section class="about" id="about">
-      <h2>About Me</h2>
-      <p>
-          I'm currently studying Computer Science at Central Michigan University and building projects to grow my skills.
-          I enjoy clean design, simple layouts, and learning how to build websites for different companies.
-      </p>
-  </section>
+            <a href="#home" class="logo">
+                CS<span>.dev</span>
+            </a>
 
-  <!--Resume download button-->
- <section class="resume" id="resume">
-    <h2>Resume</h2>
-    <div class="resume-dl">
-        <a href="assets/Resume.pdf" class="btn" download="ChristopherStone-Resume.pdf">
-            Download Resume
-        </a>
-    </div>
-</section>
+            <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                <i class="fas fa-bars"></i>
+            </button>
 
-  <!-- SKILLS SECTION -->
-  <section class="skills" id="skills">
-      <h2>Skills</h2>
-      <div class="skill-list">
-          <div class="skill">HTML</div>
-          <div class="skill">CSS</div>
-          <div class="skill">Java</div>
-          <div class="skill">Python</div>
-          <div class="skill">JavaScript</div>
-          <div class="skill">Responsive Design</div>
-          <div class="skill">AI Website Development</div>
-          <div class="skill">API</div>
-          <div class="skill">Cloudfare</div>
-          <div class="skill">SupaBase</div>
-      </div>
-  </section>
+            <div class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+                <a href="assets/Resume.pdf" class="nav-resume" download>
+                    Resume
+                </a>
+            </div>
 
-  <!-- PROJECTS SECTION -->
-  <section class="projects" id="projects">
-      <h2>Projects</h2>
+        </div>
+    </nav>
 
-      <div class="project-card">
-          <h3>Finance Manager</h3>
-          <p>I learned how to make a simple finance manager that tracks and shows expenses, has user accounts, and uses springboot and thymeleaf.</p>
-      </div>
+    <!-- HERO -->
+    <header class="hero" id="home">
 
-      <div class="project-card">
-        <h3>Fridgify</h3>
-        <p>Building a fullstack android application. It tracks food in your home, and stores it in a Supabase server. Than, using spoonacular's API, it can return recipes based off of your ingrediants. Uses Expo React Native framework. Closed beta is currently on google play.</p>
-      </div>
+        <div class="hero-content">
 
-      <div class="project-card">
-        <h3>Intel Sustainability Timeline</h3>
-        <p>Building a responsive timeline for the company Intel using HTML, CSS, and a Bootstrap layout. Uses RTL support, has accessibility features. Has its own Terms and Privacy page, as well as a subscribable newsletter. </p>
+            <div class="availability">
+                <span class="status-dot"></span>
+                Open to Summer 2027 Internships
+            </div>
 
-        <a href="https://echo294.github.io/03-prj-intel-sustainability/" class="btn">View Website</a>
-      </div>
+            <p class="hero-intro">Hello, I'm</p>
 
-      <div class="project-card">
-        <h3>Charity: Water Game</h3>
-        <p>Using JavaScript, built a very simple game in order to bring awarness to a charity that gives water to villages that need clean water.</p>
+            <h1>Christopher <span>Stone.</span></h1>
 
-        <a href="https://echo294.github.io/Charity-Water-game/" class="btn">View Website</a>
-      </div>
+            <h2>Software Developer</h2>
 
-      <div class="project-card">
-        <h3>Nasa Exploration</h3>
-        <p>Getting familiar with calling APIs, this application takes dates that are provided and uses them to pull photos of space from Nasa's own database.</p>
+            <p class="hero-description">
+                Computer Science student at Central Michigan University
+                building full-stack applications, backend systems,
+                and software solutions.
+            </p>
 
-        <a href="https://echo294.github.io/07-nasa-space-explorer/" class="btn">View Website</a>
-      </div>
+            <div class="hero-buttons">
 
-      <div class="project-card">
-        <h3>Loreal Chatbot and Routine Builder</h3>
-        <p>Using an OpenAI API, this application uses cloudfare workers and gpt-5.6-terra to create a chatbot based on Loreal make-up products. This lets you know what to use, why to use it, and it can create routines for when you should use these products.</p>
+                <a href="#projects" class="btn primary-btn">
+                    View My Projects
+                    <i class="fas fa-arrow-right"></i>
+                </a>
 
-        <a href="https://echo294.github.io/09-prj-loreal-routine-builder/" class="btn">View Website</a>
-      </div>
+                <a href="assets/Resume.pdf"
+                   class="btn secondary-btn"
+                   download="ChristopherStone-Resume.pdf">
+                    <i class="fas fa-download"></i>
+                    Download Resume
+                </a>
+
+            </div>
+
+            <div class="social-links">
+
+                <a href="https://github.com/Echo294"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/christopher-stone-81b4a5361"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+
+                <a href="mailto:Clstone294@gmail.com"
+                   aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- ABOUT -->
+        <section class="section" id="about">
+
+            <div class="section-heading">
+                <span class="section-label">01 / ABOUT</span>
+                <h2>About Me</h2>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-text">
+
+                    <p>
+                        I'm a Computer Science student at Central Michigan
+                        University with an interest in software engineering,
+                        backend development, and full-stack applications.
+                    </p>
+
+                    <p>
+                        My experience includes building REST APIs,
+                        integrating external services, developing graphical
+                        applications, managing databases, and implementing
+                        authentication and payment systems.
+                    </p>
+
+                    <p>
+                        I enjoy solving technical problems, learning new
+                        technologies, and building applications that provide
+                        awesome solutions.
+                    </p>
+
+                </div>
+
+                <div class="education-card">
+
+                    <i class="fas fa-graduation-cap card-icon"></i>
+
+                    <h3>Central Michigan University</h3>
+
+                    <p>Bachelor of Science</p>
+                    <p>Computer Science</p>
+
+                    <span class="education-date">
+                        Expected Graduation: 2028
+                    </span>
+
+                    <div class="education-divider"></div>
+
+                    <p>
+                        <i class="fas fa-location-dot"></i>
+                        Mount Pleasant, Michigan
+                    </p>
+
+                    <p>
+                        <i class="fas fa-users"></i>
+                        Association for Computing Machinery
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section" id="projects">
+
+            <div class="section-heading">
+                <span class="section-label">02 / DEVELOPMENT</span>
+                <h2>Featured Projects</h2>
+                <p>A selection of my software development projects.</p>
+            </div>
+
+            <div class="featured-grid">
+
+                <!-- TAGTEAM -->
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img
+                            src="https://raw.githubusercontent.com/Echo294/TagTeam/main/Screenshot%202026-12-02%20233410.png"
+                            alt="TagTeam website interface"
+                            loading="lazy">
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">
+                            Full-Stack Development
+                        </span>
+
+                        <h3>TagTeam</h3>
+
+                        <p>
+                            Collaborative multiplayer strategy game with
+                            a dedicated account management platform,
+                            secure authentication, and virtual currency
+                            payment integration.
+                        </p>
+
+                        <div class="project-stats">
+                            <div>
+                                <strong>7</strong>
+                                <span>REST API Endpoints</span>
+                            </div>
+                            <div>
+                                <strong>4</strong>
+                                <span>Currency Packages</span>
+                            </div>
+                        </div>
+
+                        <ul class="project-features">
+                            <li>Flask backend and SQLite database</li>
+                            <li>Password hashing and session authentication</li>
+                            <li>Stripe payment integration</li>
+                            <li>Collaborative senior design project</li>
+                        </ul>
+
+                        <div class="tech-tags">
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>SQLite</span>
+                            <span>JavaScript</span>
+                            <span>Stripe</span>
+                        </div>
+
+                        <a href="https://github.com/Echo294/TagTeam"
+                           target="_blank" rel="noopener noreferrer"
+                           class="project-link">
+                            <i class="fab fa-github"></i>
+                            View Repository
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- GAMEVAULT -->
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img
+                            src="https://raw.githubusercontent.com/Echo294/GameVault/main/Picture1.png"
+                            alt="GameVault desktop application"
+                            loading="lazy">
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">
+                            Desktop Application
+                        </span>
+
+                        <h3>GameVault</h3>
+
+                        <p>
+                            Java desktop application for managing personal
+                            video game collections with automated artwork
+                            retrieval and persistent storage.
+                        </p>
+
+                        <div class="project-stats">
+                            <div>
+                                <strong>5</strong>
+                                <span>Java Classes</span>
+                            </div>
+                            <div>
+                                <strong>4</strong>
+                                <span>Core Features</span>
+                            </div>
+                        </div>
+
+                        <ul class="project-features">
+                            <li>Interactive Java Swing interface</li>
+                            <li>RAWG API integration</li>
+                            <li>Object-oriented architecture</li>
+                            <li>Asynchronous background processing</li>
+                        </ul>
+
+                        <div class="tech-tags">
+                            <span>Java</span>
+                            <span>Swing</span>
+                            <span>RAWG API</span>
+                            <span>OOP</span>
+                        </div>
+
+                        <a href="https://github.com/Echo294/GameVault"
+                           target="_blank" rel="noopener noreferrer"
+                           class="project-link">
+                            <i class="fab fa-github"></i>
+                            View Repository
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- FRIDGIFY -->
+                <article class="project-card">
+
+                    <div class="project-image fridgify-banner">
+
+                        <i class="fas fa-utensils"></i>
+                        <h3>Fridgify</h3>
+                        <span>Smart Recipe Discovery</span>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">
+                            Mobile Development
+                        </span>
+
+                        <h3>Fridgify</h3>
+
+                        <p>
+                            Full-stack Android application that tracks
+                            household ingredients and recommends recipes
+                            using the Spoonacular API.
+                        </p>
+
+                        <div class="project-stats">
+                            <div>
+                                <strong>4</strong>
+                                <span>App Screens</span>
+                            </div>
+                            <div>
+                                <strong>10</strong>
+                                <span>Beta Users</span>
+                            </div>
+                        </div>
+
+                        <ul class="project-features">
+                            <li>React Native and Expo framework</li>
+                            <li>3 Supabase database tables</li>
+                            <li>Spoonacular recipe API integration</li>
+                            <li>Google Play closed beta</li>
+                        </ul>
+
+                        <div class="tech-tags">
+                            <span>TypeScript</span>
+                            <span>React Native</span>
+                            <span>Expo</span>
+                            <span>Supabase</span>
+                        </div>
+
+                        <a href="https://github.com/Echo294?tab=repositories&q=Fridgify"
+                           target="_blank" rel="noopener noreferrer"
+                           class="project-link">
+                            <i class="fab fa-github"></i>
+                            Find Repository
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <!-- ADDITIONAL PROJECTS -->
+            <div class="additional-heading">
+                <h3>Additional Projects</h3>
+                <p>Other applications and development exercises.</p>
+            </div>
+
+            <div class="additional-grid">
+
+                <article class="small-project">
+
+                    <i class="fas fa-wallet small-project-icon"></i>
+
+                    <h3>Finance Manager</h3>
+
+                    <p>
+                        Personal finance application for tracking
+                        income, expenses, and account balances.
+                    </p>
+
+                    <div class="tech-tags">
+                        <span>Java</span>
+                        <span>Spring Boot</span>
+                        <span>Thymeleaf</span>
+                    </div>
+
+                </article>
+
+                <article class="small-project">
+
+                    <i class="fas fa-rocket small-project-icon"></i>
+
+                    <h3>NASA Space Explorer</h3>
+
+                    <p>
+                        Interactive web application that retrieves
+                        astronomical images using NASA's API.
+                    </p>
+
+                    <div class="tech-tags">
+                        <span>JavaScript</span>
+                        <span>REST API</span>
+                    </div>
+
+                    <a href="https://echo294.github.io/07-nasa-space-explorer/"
+                       target="_blank" rel="noopener noreferrer"
+                       class="project-link">
+                        Live Demo <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+                <article class="small-project">
+
+                    <i class="fas fa-leaf small-project-icon"></i>
+
+                    <h3>Intel Sustainability</h3>
+
+                    <p>
+                        Responsive sustainability timeline featuring
+                        accessibility improvements and RTL support.
+                    </p>
+
+                    <div class="tech-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Bootstrap</span>
+                    </div>
+
+                    <a href="https://echo294.github.io/03-prj-intel-sustainability/"
+                       target="_blank" rel="noopener noreferrer"
+                       class="project-link">
+                        Live Demo <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+                <article class="small-project">
+
+                    <i class="fas fa-robot small-project-icon"></i>
+
+                    <h3>L'Oréal Routine Builder</h3>
+
+                    <p>
+                        AI-powered chatbot that generates personalized
+                        beauty routines using product information.
+                    </p>
+
+                    <div class="tech-tags">
+                        <span>JavaScript</span>
+                        <span>OpenAI API</span>
+                        <span>Cloudflare</span>
+                    </div>
+
+                    <a href="https://echo294.github.io/09-prj-loreal-routine-builder/"
+                       target="_blank" rel="noopener noreferrer"
+                       class="project-link">
+                        Live Demo <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+                <article class="small-project">
+
+                    <i class="fas fa-droplet small-project-icon"></i>
+
+                    <h3>Charity: Water Game</h3>
+
+                    <p>
+                        Interactive browser game designed to raise
+                        awareness of clean water accessibility.
+                    </p>
+
+                    <div class="tech-tags">
+                        <span>JavaScript</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+
+                    <a href="https://echo294.github.io/Charity-Water-game/"
+                       target="_blank" rel="noopener noreferrer"
+                       class="project-link">
+                        Live Demo <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section" id="skills">
+
+            <div class="section-heading">
+                <span class="section-label">03 / TECHNOLOGIES</span>
+                <h2>Technical Skills</h2>
+                <p>Languages, frameworks, and tools I've worked with.</p>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+
+                    <i class="fas fa-code card-icon"></i>
+                    <h3>Languages</h3>
+
+                    <div class="skill-list">
+                        <span>Java</span>
+                        <span>Python</span>
+                        <span>JavaScript</span>
+                        <span>TypeScript</span>
+                        <span>SQL</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <i class="fas fa-layer-group card-icon"></i>
+                    <h3>Frameworks & Libraries</h3>
+
+                    <div class="skill-list">
+                        <span>Flask</span>
+                        <span>Spring Boot</span>
+                        <span>React</span>
+                        <span>React Native</span>
+                        <span>Expo</span>
+                        <span>Swing</span>
+                        <span>Thymeleaf</span>
+                        <span>Bootstrap</span>
+                    </div>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <i class="fas fa-database card-icon"></i>
+                    <h3>Databases & Platforms</h3>
+
+                    <div class="skill-list">
+                        <span>SQLite</span>
+                        <span>Supabase</span>
+                        <span>GitHub Pages</span>
+                        <span>Cloudflare Workers</span>
+                    </div>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <i class="fas fa-terminal card-icon"></i>
+                    <h3>Developer Tools</h3>
+
+                    <div class="skill-list">
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>Docker</span>
+                        <span>Maven</span>
+                        <span>VS Code</span>
+                        <span>Eclipse</span>
+                        <span>Codespaces</span>
+                    </div>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <i class="fas fa-plug card-icon"></i>
+                    <h3>API Integrations</h3>
+
+                    <div class="skill-list">
+                        <span>REST APIs</span>
+                        <span>Stripe</span>
+                        <span>RAWG</span>
+                        <span>Spoonacular</span>
+                        <span>NASA API</span>
+                        <span>OpenAI API</span>
+                    </div>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <i class="fas fa-laptop-code card-icon"></i>
+                    <h3>Software Engineering</h3>
+
+                    <div class="skill-list">
+                        <span>OOP</span>
+                        <span>Authentication</span>
+                        <span>Full-Stack Development</span>
+                        <span>Database Integration</span>
+                        <span>Responsive Design</span>
+                        <span>Multithreading</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="section" id="experience">
+
+            <div class="section-heading">
+                <span class="section-label">04 / EXPERIENCE</span>
+                <h2>Professional Experience</h2>
+            </div>
+
+            <div class="experience-grid">
+
+                <article class="experience-card">
+
+                    <span class="experience-date">
+                        September 2026 — Present
+                    </span>
+
+                    <h3>Keyholder</h3>
+                    <h4>GameStop</h4>
+
+                    <p class="location">Mount Pleasant, Michigan</p>
+
+                    <ul>
+                        <li>Manage inventory and product distribution.</li>
+                        <li>Troubleshoot customer technology issues.</li>
+                        <li>Oversee opening and closing procedures.</li>
+                        <li>Manage cash records and POS operations.</li>
+                    </ul>
+
+                </article>
+
+                <article class="experience-card">
+
+                    <span class="experience-date">
+                        June 2025 — August 2025
+                    </span>
+
+                    <h3>Server</h3>
+                    <h4>Bavarian Inn & Restaurant</h4>
+
+                    <p class="location">Frankenmuth, Michigan</p>
+
+                    <ul>
+                        <li>Delivered high-quality customer service.</li>
+                        <li>Managed competing customer requests.</li>
+                        <li>Developed communication and problem-solving skills.</li>
+                        <li>Received 15+ positive customer comment cards.</li>
+                    </ul>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact" id="contact">
+
+            <span class="section-label">05 / CONTACT</span>
+
+            <h2>Let's Connect.</h2>
+
+            <p>
+                I'm currently seeking software engineering internships
+                and opportunities to contribute to meaningful projects.
+                Feel free to reach out!
+            </p>
+
+            <div class="contact-buttons">
+
+                <a href="mailto:Clstone294@gmail.com"
+                   class="btn primary-btn">
+                    <i class="fas fa-envelope"></i>
+                    Email Me
+                </a>
+
+                <a href="https://github.com/Echo294"
+                   target="_blank" rel="noopener noreferrer"
+                   class="btn secondary-btn">
+                    <i class="fab fa-github"></i>
+                    GitHub
+                </a>
+
+                <a href="https://www.linkedin.com/in/christopher-stone-81b4a5361"
+                   target="_blank" rel="noopener noreferrer"
+                   class="btn secondary-btn">
+                    <i class="fab fa-linkedin"></i>
+                    LinkedIn
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
 
 
+    <footer>
 
-  </section>
+        <p>
+            &copy; <span id="year">2026</span> Christopher Stone.
+            Built with HTML, CSS, and JavaScript.
+        </p>
 
-    </section>
-
-
-  <!-- CONTACT SECTION -->
-  <section class="contact" id="contact">
-      <h2>Contact</h2>
-      <p>Feel free to reach out if you'd like to connect or collaborate.</p>
-      <a href="mailto:yourstuffisonfire@gmail.com" class="btn">Email Me</a>
-      <a href="https://github.com/Echo294" class="btn">GitHub</a>
-  </section>
+    </footer>
 
 </body>
 </html>
